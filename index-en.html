@@ -34,6 +34,7 @@ a{color:var(--bleu);text-underline-offset:3px}
 .btn:hover{background:#97350F}
 .vide{background:none;color:inherit;box-shadow:inset 0 0 0 1.5px currentColor}
 .vide:hover{background:#0D3D6B14}
+a[target]::after{content:"\2197";content:"\2197" / " (new tab)";margin-left:.3em;font-size:.8em}
 .rang{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
 
 header{position:sticky;top:0;z-index:5;background:var(--fond);border-bottom:1px solid var(--trait)}
@@ -43,6 +44,8 @@ nav{margin-left:auto;display:flex;align-items:center;gap:26px;font-size:.95rem}
 nav a:not(.btn){color:var(--gris);text-decoration:none;padding:10px 0}
 nav a:not(.btn):hover{color:var(--encre);text-decoration:underline}
 nav .btn{min-height:44px;padding:0 18px}
+header a{white-space:nowrap}
+@media(max-width:1060px){nav{gap:14px}}
 #menu{display:none;margin-left:auto;min-height:44px;padding:0 14px;border:1px solid var(--trait);border-radius:7px;background:#fff;font:500 1rem 'DM Sans',sans-serif;color:var(--encre)}
 .langue{display:flex;flex:none;border:1px solid #A9B2C0;border-radius:7px;overflow:hidden;font-size:.9rem;font-weight:600}
 .langue>*{display:grid;place-items:center;min-width:42px;min-height:42px;text-decoration:none}
@@ -120,10 +123,10 @@ footer nav a:not(.btn):hover{color:#fff}
   <a href="#haut"><img src="assets/logo.png" alt="Passerelles Afrique-Canada"></a>
   <button id="menu" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
   <nav id="nav" aria-label="Main">
-    <a href="https://api-solutions.passerelles.africa">API Solutions</a>
-    <a href="https://pay.passerelles.africa">Pay</a>
-    <a href="https://knn.passerelles.africa/en/">KNN</a>
-    <a href="https://digitalservices.passerelles.africa">Connect</a>
+    <a href="https://api-solutions.passerelles.africa" target="_blank" rel="noopener">API Solutions</a>
+    <a href="https://pay.passerelles.africa" target="_blank" rel="noopener">Pay</a>
+    <a href="https://knn.passerelles.africa/en/" target="_blank" rel="noopener">KNN</a>
+    <a href="https://digitalservices.passerelles.africa" target="_blank" rel="noopener">Connect</a>
     <a class="btn" href="#contact">Contact us</a>
   </nav>
   <div class="langue"><a href="index.html" lang="fr" aria-label="Version française">FR</a><span aria-current="true">EN</span></div>
@@ -166,7 +169,7 @@ footer nav a:not(.btn):hover{color:#fff}
     <h2>Passerelles API Solutions</h2>
     <p>Software your institution installs on its own systems to open a payment API to its business clients. They collect and pay from their own tools. You keep the accounts, the funds and the final say. The software can be customized to your systems, your rules and your country.</p>
     <div class="etat"><span>Today the software follows the standard of the West African central bank (BCEAO): all 40 operations of Business API 1.5.0 work against a simulated bank and a simulated PI-SPI, its instant payment platform. Another standard means an adaptation, to be built with you. It is not certified by the BCEAO.</span></div>
-    <div class="rang"><a class="btn" href="#contact" data-profil="banque">Request a demo</a><a class="btn vide" href="https://api-solutions.passerelles.africa">Explore API Solutions (in French)</a></div>
+    <div class="rang"><a class="btn" href="#contact" data-profil="banque">Request a demo</a><a class="btn vide" href="https://api-solutions.passerelles.africa" target="_blank" rel="noopener">Explore API Solutions (in French)</a></div>
   </div>
   <figure><img src="assets/api-solutions.jpg?v=2" width="1600" height="770" alt="Demo screen in French: a business requests 25,000 CFA francs, the customer accepts on a phone, the bank follows the transaction."><figcaption>The business, its customer and the bank, side by side in the demo (in French). Sample data.</figcaption></figure>
 </div></section>
@@ -178,7 +181,7 @@ footer nav a:not(.btn):hover{color:#fff}
     <p>A payment service between West Africa and Canada, by bank card, mobile money and instant payment in CFA francs.</p>
     <p class="plus">We can also explore a turnkey solution: a payment service installed at a licensed institution, under its own brand.</p>
     <div class="etat"><b>In preparation</b><span>The website is live, in French. The service is not open to sellers yet, and the turnkey solution is at the planning stage.</span></div>
-    <div class="rang"><a class="btn vide" href="https://pay.passerelles.africa">Visit pay.passerelles.africa</a></div>
+    <div class="rang"><a class="btn vide" href="https://pay.passerelles.africa" target="_blank" rel="noopener">Visit pay.passerelles.africa</a></div>
   </div>
   <ol class="pas">
     <li><div><h3>The seller prepares the request</h3><p>It states the amount and what the purchase is for.</p></div></li>
@@ -193,7 +196,7 @@ footer nav a:not(.btn):hover{color:#fff}
     <h2>KNN, KORA News Network</h2>
     <p>News on West African economies and markets, in English and French: stock exchanges, bonds, currencies, inflation, external trade, public budgets and commodities.</p>
     <div class="etat"><b>Live, in beta</b><span>The site is still under construction. Its data is shown for illustration and may contain errors.</span></div>
-    <div class="rang"><a class="btn" href="https://knn.passerelles.africa/en/">Read KNN</a></div>
+    <div class="rang"><a class="btn" href="https://knn.passerelles.africa/en/" target="_blank" rel="noopener">Read KNN</a></div>
   </div>
   <figure><img class="haut" src="assets/knn.jpg?v=2" width="1190" height="770" alt="KNN home page in French: news ticker, lead story and market sections."><figcaption>The KNN home page in French, January 1, 2027.</figcaption></figure>
 </div></section>
@@ -239,7 +242,7 @@ footer nav a:not(.btn):hover{color:#fff}
 
 <footer><div class="in">
   <span>© 2027 Passerelles Africa-Canada</span>
-  <nav aria-label="Footer"><a href="https://api-solutions.passerelles.africa">API Solutions</a><a href="https://pay.passerelles.africa">Pay</a><a href="https://knn.passerelles.africa/en/">KNN</a><a href="https://digitalservices.passerelles.africa">Connect</a><a href="#contact">Contact</a></nav>
+  <nav aria-label="Footer"><a href="https://api-solutions.passerelles.africa" target="_blank" rel="noopener">API Solutions</a><a href="https://pay.passerelles.africa" target="_blank" rel="noopener">Pay</a><a href="https://knn.passerelles.africa/en/" target="_blank" rel="noopener">KNN</a><a href="https://digitalservices.passerelles.africa" target="_blank" rel="noopener">Connect</a><a href="#contact">Contact</a></nav>
 </div></footer>
 
 <script>
