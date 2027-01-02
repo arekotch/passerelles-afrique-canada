@@ -44,6 +44,10 @@ nav a:not(.btn){color:var(--gris);text-decoration:none;padding:10px 0}
 nav a:not(.btn):hover{color:var(--encre);text-decoration:underline}
 nav .btn{min-height:44px;padding:0 18px}
 #menu{display:none;margin-left:auto;min-height:44px;padding:0 14px;border:1px solid var(--trait);border-radius:7px;background:#fff;font:500 1rem 'DM Sans',sans-serif;color:var(--encre)}
+.langue{display:flex;flex:none;border:1px solid #A9B2C0;border-radius:7px;overflow:hidden;font-size:.9rem;font-weight:600}
+.langue>*{display:grid;place-items:center;min-width:42px;min-height:42px;text-decoration:none}
+.langue span{background:var(--nuit);color:#fff}
+.langue a:hover{background:#E3EDF6}
 
 .tete{background:linear-gradient(#FAFBFC,#FCE9CC);padding:clamp(40px,6vw,76px) 0 0}
 .tete .in{padding:0 max(5vw,20px);max-width:1310px;display:grid;grid-template-columns:7fr 5fr;gap:24px 64px;align-items:end}
@@ -107,7 +111,7 @@ footer nav a:not(.btn):hover{color:#fff}
  header nav.ouvert{display:grid;gap:4px;position:absolute;top:100%;left:0;right:0;background:var(--fond);border-bottom:1px solid var(--trait);padding:14px max(5vw,20px) 20px}
  header nav.ouvert a{min-height:44px}
 }
-@media(max-width:480px){figure img{height:330px;object-fit:cover;object-position:50% 0}figure img.haut{object-position:0 0}form .mi{grid-column:1/-1}header img{height:36px}}
+@media(max-width:480px){header .in{gap:10px}#menu{padding:0 10px;flex:none}.langue>*{min-width:34px}header .in>a{flex:0 1 auto}header .in>a img{height:auto;max-height:36px}figure img{height:330px;object-fit:cover;object-position:50% 0}figure img.haut{object-position:0 0}form .mi{grid-column:1/-1}header img{height:36px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
 </head>
@@ -117,12 +121,12 @@ footer nav a:not(.btn):hover{color:#fff}
   <button id="menu" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
   <nav id="nav" aria-label="Main">
     <a href="#api-solutions">API Solutions</a>
-    <a href="#pay">Pay</a>
-    <a href="#knn">KNN</a>
-    <a href="#domaines">Connect</a>
-    <a href="index.html" lang="fr">Français</a>
+    <a href="https://pay.passerelles.africa">Pay</a>
+    <a href="https://knn.passerelles.africa/en/">KNN</a>
+    <a href="https://digitalservices.passerelles.africa">Connect</a>
     <a class="btn" href="#contact">Contact us</a>
   </nav>
+  <div class="langue"><a href="index.html" lang="fr" aria-label="Version française">FR</a><span aria-current="true">EN</span></div>
 </div></header>
 
 <main id="haut">
@@ -235,7 +239,7 @@ footer nav a:not(.btn):hover{color:#fff}
 
 <footer><div class="in">
   <span>© 2027 Passerelles Africa-Canada</span>
-  <nav aria-label="Footer"><a href="#api-solutions">API Solutions</a><a href="https://pay.passerelles.africa">Pay</a><a href="https://knn.passerelles.africa/en/">KNN</a><a href="connect-en.html">Connect</a><a href="#contact">Contact</a></nav>
+  <nav aria-label="Footer"><a href="#api-solutions">API Solutions</a><a href="https://pay.passerelles.africa">Pay</a><a href="https://knn.passerelles.africa/en/">KNN</a><a href="https://digitalservices.passerelles.africa">Connect</a><a href="#contact">Contact</a></nav>
 </div></footer>
 
 <script>
