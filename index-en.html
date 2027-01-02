@@ -77,6 +77,7 @@ figcaption{margin-top:14px;font-size:.92rem;color:var(--gris)}
 .plus{margin-top:14px;color:var(--gris)}
 .pay figcaption{color:#CFE0F1}
 .dom{background:var(--sable)}
+#knn{background:#E3EDF6}
 .ext{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:0 28px;align-items:baseline;font:400 clamp(2.3rem,5.4vw,4.3rem)/1.12 'DM Serif Display',Georgia,serif;color:var(--nuit)}
 .ext li:first-child{flex-basis:100%;font-size:clamp(4.2rem,11.5vw,9rem);color:var(--orange);line-height:1}
 .dom .etat{border-color:#E4D3B6}
@@ -115,9 +116,9 @@ footer nav a:not(.btn):hover{color:#fff}
   <a href="#haut"><img src="assets/logo.png" alt="Passerelles Afrique-Canada"></a>
   <button id="menu" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
   <nav id="nav" aria-label="Main">
-    <a href="#knn">KNN</a>
     <a href="#api-solutions">API Solutions</a>
     <a href="#pay">Pay</a>
+    <a href="#knn">KNN</a>
     <a href="#domaines">Connect</a>
     <a href="index.html" lang="fr">Français</a>
     <a class="btn" href="#contact">Contact us</a>
@@ -129,7 +130,7 @@ footer nav a:not(.btn):hover{color:#fff}
   <div class="in">
     <h1>We build digital services for finance and business</h1>
     <div>
-      <p>West African economic news, API software for banks, a payment service and domain names.</p>
+      <p>API software for banks, a payment service, West African economic news and domain names.</p>
       <div class="rang"><a class="btn" href="#contact">Talk about your project</a></div>
     </div>
   </div>
@@ -154,17 +155,6 @@ footer nav a:not(.btn):hover{color:#fff}
     <g fill="none" stroke="#8FC0E8" stroke-width="6" stroke-linecap="round"><path d="M330 352q24-18 48 0t48 0 48 0 48 0"/><path d="M800 348q24-18 48 0t48 0 48 0 48 0"/><path d="M560 396q24-18 48 0t48 0 48 0 48 0 48 0"/></g>
   </svg>
 </section>
-
-<section class="band" id="knn"><div class="in duo">
-  <div>
-    <p class="pour">For following the region's economy</p>
-    <h2>KNN, KORA News Network</h2>
-    <p>News on West African economies and markets, in English and French: stock exchanges, bonds, currencies, inflation, external trade, public budgets and commodities.</p>
-    <div class="etat"><b>Live, in beta</b><span>The site is still under construction. Its data is shown for illustration and may contain errors.</span></div>
-    <div class="rang"><a class="btn" href="https://knn.passerelles.africa/en/">Read KNN</a></div>
-  </div>
-  <figure><img class="haut" src="assets/knn.jpg?v=2" width="1190" height="770" alt="KNN home page in French: news ticker, lead story and market sections."><figcaption>The KNN home page in French, January 1, 2027.</figcaption></figure>
-</div></section>
 
 <section class="band pay" id="api-solutions"><div class="in duo">
   <div>
@@ -193,6 +183,17 @@ footer nav a:not(.btn):hover{color:#fff}
   </ol>
 </div></section>
 
+<section class="band" id="knn"><div class="in duo">
+  <div>
+    <p class="pour">For following the region's economy</p>
+    <h2>KNN, KORA News Network</h2>
+    <p>News on West African economies and markets, in English and French: stock exchanges, bonds, currencies, inflation, external trade, public budgets and commodities.</p>
+    <div class="etat"><b>Live, in beta</b><span>The site is still under construction. Its data is shown for illustration and may contain errors.</span></div>
+    <div class="rang"><a class="btn" href="https://knn.passerelles.africa/en/">Read KNN</a></div>
+  </div>
+  <figure><img class="haut" src="assets/knn.jpg?v=2" width="1190" height="770" alt="KNN home page in French: news ticker, lead story and market sections."><figcaption>The KNN home page in French, January 1, 2027.</figcaption></figure>
+</div></section>
+
 <section class="band dom" id="domaines"><div class="in duo">
   <div>
     <p class="pour">For businesses and non-profits</p>
@@ -219,9 +220,9 @@ footer nav a:not(.btn):hover{color:#fff}
     <label>Organization<input id="f-org" name="organisation" autocomplete="organization"></label>
     <label>Your request is about<select id="f-type" name="profil" required>
       <option value="">Choose</option>
-      <option value="knn">KNN</option>
       <option value="banque">API Solutions, for a financial institution</option>
       <option value="pay">Passerelles Pay, or a turnkey solution</option>
+      <option value="knn">KNN</option>
       <option value="domaine">A domain name or hosting</option>
       <option value="autre">Something else</option>
     </select></label>
@@ -234,7 +235,7 @@ footer nav a:not(.btn):hover{color:#fff}
 
 <footer><div class="in">
   <span>© 2027 Passerelles Africa-Canada</span>
-  <nav aria-label="Footer"><a href="https://knn.passerelles.africa/en/">KNN</a><a href="#api-solutions">API Solutions</a><a href="https://pay.passerelles.africa">Pay</a><a href="connect-en.html">Connect</a><a href="#contact">Contact</a></nav>
+  <nav aria-label="Footer"><a href="#api-solutions">API Solutions</a><a href="https://pay.passerelles.africa">Pay</a><a href="https://knn.passerelles.africa/en/">KNN</a><a href="connect-en.html">Connect</a><a href="#contact">Contact</a></nav>
 </div></footer>
 
 <script>

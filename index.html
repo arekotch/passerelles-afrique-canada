@@ -77,6 +77,7 @@ figcaption{margin-top:14px;font-size:.92rem;color:var(--gris)}
 .plus{margin-top:14px;color:var(--gris)}
 .pay figcaption{color:#CFE0F1}
 .dom{background:var(--sable)}
+#knn{background:#E3EDF6}
 .ext{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:0 28px;align-items:baseline;font:400 clamp(2.3rem,5.4vw,4.3rem)/1.12 'DM Serif Display',Georgia,serif;color:var(--nuit)}
 .ext li:first-child{flex-basis:100%;font-size:clamp(4.2rem,11.5vw,9rem);color:var(--orange);line-height:1}
 .dom .etat{border-color:#E4D3B6}
@@ -115,9 +116,9 @@ footer nav a:not(.btn):hover{color:#fff}
   <a href="#haut"><img src="assets/logo.png" alt="Passerelles Afrique-Canada"></a>
   <button id="menu" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
   <nav id="nav" aria-label="Principale">
-    <a href="#knn">KNN</a>
     <a href="#api-solutions">API Solutions</a>
     <a href="#pay">Pay</a>
+    <a href="#knn">KNN</a>
     <a href="#domaines">Connect</a>
     <a href="index-en.html" lang="en">English</a>
     <a class="btn" href="#contact">Nous écrire</a>
@@ -129,7 +130,7 @@ footer nav a:not(.btn):hover{color:#fff}
   <div class="in">
     <h1>Nous construisons des services numériques pour la finance et les entreprises</h1>
     <div>
-      <p>L'actualité économique de l'Afrique de l'Ouest, un logiciel d'API pour les banques, un service de paiement et des noms de domaine.</p>
+      <p>Un logiciel d'API pour les banques, un service de paiement, l'actualité économique de l'Afrique de l'Ouest et des noms de domaine.</p>
       <div class="rang"><a class="btn" href="#contact">Parler de votre projet</a></div>
     </div>
   </div>
@@ -154,17 +155,6 @@ footer nav a:not(.btn):hover{color:#fff}
     <g fill="none" stroke="#8FC0E8" stroke-width="6" stroke-linecap="round"><path d="M330 352q24-18 48 0t48 0 48 0 48 0"/><path d="M800 348q24-18 48 0t48 0 48 0 48 0"/><path d="M560 396q24-18 48 0t48 0 48 0 48 0 48 0"/></g>
   </svg>
 </section>
-
-<section class="band" id="knn"><div class="in duo">
-  <div>
-    <p class="pour">Pour suivre l'économie de la région</p>
-    <h2>KNN, KORA News Network</h2>
-    <p>L'actualité de l'économie et des marchés d'Afrique de l'Ouest, en français et en anglais : bourses, obligations, monnaies, inflation, commerce extérieur, budgets publics et matières premières.</p>
-    <div class="etat"><b>En ligne, en version bêta</b><span>Le site est encore en construction. Ses données sont données à titre illustratif et peuvent comporter des erreurs.</span></div>
-    <div class="rang"><a class="btn" href="https://knn.passerelles.africa/fr/">Lire KNN</a></div>
-  </div>
-  <figure><img class="haut" src="assets/knn.jpg?v=2" width="1190" height="770" alt="Page d'accueil de KNN : bandeau des nouvelles en bref, article à la une et rubriques des marchés."><figcaption>La page d'accueil de KNN, le 1er janvier 2027.</figcaption></figure>
-</div></section>
 
 <section class="band pay" id="api-solutions"><div class="in duo">
   <div>
@@ -193,6 +183,17 @@ footer nav a:not(.btn):hover{color:#fff}
   </ol>
 </div></section>
 
+<section class="band" id="knn"><div class="in duo">
+  <div>
+    <p class="pour">Pour suivre l'économie de la région</p>
+    <h2>KNN, KORA News Network</h2>
+    <p>L'actualité de l'économie et des marchés d'Afrique de l'Ouest, en français et en anglais : bourses, obligations, monnaies, inflation, commerce extérieur, budgets publics et matières premières.</p>
+    <div class="etat"><b>En ligne, en version bêta</b><span>Le site est encore en construction. Ses données sont données à titre illustratif et peuvent comporter des erreurs.</span></div>
+    <div class="rang"><a class="btn" href="https://knn.passerelles.africa/fr/">Lire KNN</a></div>
+  </div>
+  <figure><img class="haut" src="assets/knn.jpg?v=2" width="1190" height="770" alt="Page d'accueil de KNN : bandeau des nouvelles en bref, article à la une et rubriques des marchés."><figcaption>La page d'accueil de KNN, le 1er janvier 2027.</figcaption></figure>
+</div></section>
+
 <section class="band dom" id="domaines"><div class="in duo">
   <div>
     <p class="pour">Pour les entreprises et les associations</p>
@@ -219,9 +220,9 @@ footer nav a:not(.btn):hover{color:#fff}
     <label>Organisation<input id="f-org" name="organisation" autocomplete="organization"></label>
     <label>Votre demande concerne<select id="f-type" name="profil" required>
       <option value="">Choisir</option>
-      <option value="knn">KNN</option>
       <option value="banque">API Solutions, pour un établissement financier</option>
       <option value="pay">Passerelles Pay, ou une solution clé en main</option>
+      <option value="knn">KNN</option>
       <option value="domaine">Un nom de domaine ou un hébergement</option>
       <option value="autre">Autre chose</option>
     </select></label>
@@ -234,7 +235,7 @@ footer nav a:not(.btn):hover{color:#fff}
 
 <footer><div class="in">
   <span>© 2027 Passerelles Afrique-Canada</span>
-  <nav aria-label="Pied de page"><a href="https://knn.passerelles.africa/fr/">KNN</a><a href="#api-solutions">API Solutions</a><a href="https://pay.passerelles.africa">Pay</a><a href="connect.html">Connect</a><a href="#contact">Contact</a></nav>
+  <nav aria-label="Pied de page"><a href="#api-solutions">API Solutions</a><a href="https://pay.passerelles.africa">Pay</a><a href="https://knn.passerelles.africa/fr/">KNN</a><a href="connect.html">Connect</a><a href="#contact">Contact</a></nav>
 </div></footer>
 
 <script>
